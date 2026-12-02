@@ -1,0 +1,12 @@
+# The page stays behind the passphrase: only the ENCRYPTED docs/index.html is committed
+eastside_discussion.html
+.report_password
+# knit intermediates
+eastside_discussion.knit.md
+eastside_discussion.utf8.md
+eastside_discussion.knit_meta.rds
+eastside_discussion_files/
+eastside_discussion.knit_files/
+.Rproj.user/
+.Rhistory
+.DS_Store
